@@ -1,6 +1,6 @@
 # Patch coverage caps for nnU-Net
 
-When memory permits, nnU-Net can plan a training patch close to the size of an entire image. These planners add a coverage limit after nnU-Net sizes the patch for its memory budget. For training case $i$, let $s_{id}$ be its cropped extent in voxels along axis $d$ after resampling to the configuration spacing, and let $p_d$ be the patch extent. Equation (1) gives the covered fraction
+When memory permits, nnU-Net can plan a training patch close to the size of an entire image. These planners add a coverage limit after nnU-Net sizes the patch for its memory budget. For training case $i$, let $s_{id}$ be its cropped extent in voxels along axis $d$ after resampling to the configuration spacing, and let $p_d$ be the patch extent. The covered fraction is
 
 $$
 C_i(p) = \frac{\prod_d \min(p_d,s_{id})}{\prod_d s_{id}}.
@@ -10,12 +10,14 @@ The planner uses the median of the per-case fractions. It takes cropped shapes a
 
 ## Installation
 
-In the Python environment containing nnU-Net, install the local repository and register its planners.
+In the Python environment containing nnU-Net, install the package and register its planners.
 
 ```sh
-pip install ./nnunet-coverage-cap
+pip install git+https://github.com/yusun19/nnunet-coverage-cap.git
 coverage-cap-install
 ```
+
+To install from a local copy instead, run `pip install ./nnunet-coverage-cap`.
 
 The installer copies the planner module into the active installation's `nnunetv2/experiment_planning/experiment_planners/` directory. Run it again after updating the package. This makes the four class names available to the native `-pl` option.
 
