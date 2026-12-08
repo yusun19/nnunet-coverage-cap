@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nnunet-coverage-cap"
+version = "0.1.0"
+description = "Patch coverage caps for nnU-Net experiment planning"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["nnunetv2==2.6.2", "numpy", "scipy", "dynamic-network-architectures"]
+authors = [
+    {name = "Yinan Sun"},
+    {name = "Xin Li"},
+    {name = "Qinhe Zhang"},
+    {name = "Ailian Liu"},
+    {name = "Hongkai Wang", email = "wang.hongkai@dlut.edu.cn"},
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+coverage-cap-install = "nnunet_coverage_cap.install:main"
+coverage-cap-report = "nnunet_coverage_cap.report:main"
+coverage-cap-plan = "nnunet_coverage_cap.plan:main"
+
+[tool.setuptools]
+packages = ["nnunet_coverage_cap"]

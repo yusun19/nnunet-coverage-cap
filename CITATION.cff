@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper listed in the README."
+type: software
+title: "nnunet-coverage-cap"
+version: 0.1.0
+license: Apache-2.0
+authors:
+  - given-names: Yinan
+    family-names: Sun
+  - given-names: Xin
+    family-names: Li
+  - given-names: Qinhe
+    family-names: Zhang
+  - given-names: Ailian
+    family-names: Liu
+  - given-names: Hongkai
+    family-names: Wang
+    email: wang.hongkai@dlut.edu.cn

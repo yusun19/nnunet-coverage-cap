@@ -1,0 +1,6 @@
+nnunet-coverage-cap
+Modifications Copyright 2026 Yinan Sun, Xin Li, Qinhe Zhang, Ailian Liu, Hongkai Wang.
+
+Parts of the experiment planners are modified from nnU-Net v2.6.2,
+distributed under the Apache License, Version 2.0.
+Copyright [2019] [Division of Medical Image Computing, German Cancer Research Center (DKFZ), Heidelberg, Germany]
