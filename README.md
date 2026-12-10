@@ -52,8 +52,8 @@ Choose `nnUNetPlannerCoverageCap` for the default network or `nnUNetPlannerResEn
 | Python attribute or keyword | Planning CLI option | Default | Effect |
 | --- | --- | --- | --- |
 | `coverage_cap` | `--coverage-cap` | 0.40 | Begin cap-driven reduction above this median fraction. |
-| `coverage_floor` | `--coverage-floor` | 0.25 | Stop before accepting a step below this median fraction. |
-| `min_extent_guard` | `--[no-]min-extent-guard` | True | Protect foreground extents during cap-driven steps. |
+| `coverage_floor` | `--coverage-floor` | 0.25 | Stop before accepting a step below this median fraction. The default equals the threshold below which nnU-Net v2.6.2 adds a low-resolution configuration. |
+| `min_extent_guard` | `--[no-]min-extent-guard` | True | Protect foreground extents during cap-driven steps; called the target-extent guard in the paper. |
 | `keep_parent_batch` | `--[no-]keep-parent-batch` | True | Keep the memory-limited parent batch. Disabling this option recalculates batch on the final patch. |
 | `plans_suffix` | `--plans-suffix` | derived | Append the cap percentage to the parent plans identifier, e.g. `nnUNetPlans_CovCap40`. A supplied suffix replaces the derived suffix. |
 
@@ -84,4 +84,4 @@ coverage-cap-report "$nnUNet_preprocessed/DatasetXXX/nnUNetPlans_CovCap40.json" 
 
 Tested with nnU-Net v2.6.2. Other versions are untested.
 
-Sun et al., “More Context Is Not Always Better: An Upper Bound on Patch Coverage for Cross-Center nnU-Net Segmentation of MRI”, MIDL 2027 (under review).
+Sun et al., “More Context Is Not Always Better: Capping Patch Coverage for Cross-Center nnU-Net Segmentation of MRI”, MIDL 2027 (under review).

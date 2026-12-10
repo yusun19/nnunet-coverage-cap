@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "Please cite the accompanying paper listed in the README."
+message: "If you use this software, please cite the accompanying paper."
 type: software
 title: "nnunet-coverage-cap"
 version: 0.1.0
@@ -16,3 +16,22 @@ authors:
   - given-names: Hongkai
     family-names: Wang
     email: wang.hongkai@dlut.edu.cn
+repository-code: "https://github.com/yusun19/nnunet-coverage-cap"
+preferred-citation:
+  type: conference-paper
+  title: "More Context Is Not Always Better: Capping Patch Coverage for Cross-Center nnU-Net Segmentation of MRI"
+  authors:
+    - given-names: Yinan
+      family-names: Sun
+    - given-names: Xin
+      family-names: Li
+    - given-names: Qinhe
+      family-names: Zhang
+    - given-names: Ailian
+      family-names: Liu
+    - given-names: Hongkai
+      family-names: Wang
+  conference:
+    name: "Medical Imaging with Deep Learning (MIDL 2027)"
+  year: 2027
+  notes: "Under review"
